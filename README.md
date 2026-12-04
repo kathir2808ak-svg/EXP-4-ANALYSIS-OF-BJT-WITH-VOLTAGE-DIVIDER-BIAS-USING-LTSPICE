@@ -20,7 +20,8 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 7								
 8								
 9								
-10								
+10
+CIRCUIT DIAGRAM:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b70bfdb6-fb21-474f-b67c-d12197359788" />
 
 
